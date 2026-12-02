@@ -9,10 +9,13 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "overrides": {
+    "monaco-editor": "0.52.2"
+  },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
     "@tailwindcss/vite": "^4.3.5",
-    "monaco-editor": "^0.57.0",
+    "monaco-editor": "0.52.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "tailwindcss": "^4.3.5",
