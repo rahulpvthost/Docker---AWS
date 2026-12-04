@@ -55,7 +55,7 @@ function App() {
     };
   }, [userName, ydoc]);
 
-  // bind editor once BOTH editor and provider exist
+  
   useEffect(() => {
     if (!editor || !provider) return;
     const binding = new MonacoBinding(
