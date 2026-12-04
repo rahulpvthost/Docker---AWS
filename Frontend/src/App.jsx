@@ -30,7 +30,7 @@ function App() {
   useEffect(() => {
     if (!userName) return;
 
-    const p = new SocketIOProvider('http://localhost:3000', 'monaco', ydoc, {
+    const p = new SocketIOProvider('/', 'monaco', ydoc, {
       autoConnect: true,
     });
     p.awareness.setLocalStateField('user', { name: userName });
